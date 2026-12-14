@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lucas Shorts, aplicativo independente para gerenciar os canais próprios do titular no YouTube.">
+  <title>Política de Privacidade | Lucas Shorts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header"><div class="wrap header-inner">
+    <a class="brand" href="index.html"><span aria-hidden="true">LS</span> Lucas Shorts</a>
+    <nav aria-label="Navegação principal"><a href="index.html">Início</a> <a href="privacidade.html" aria-current="page">Privacidade</a> <a href="termos.html">Termos</a></nav>
+  </div></header>
+  <main id="conteudo" class="wrap">
+    <article class="legal">
+      <h1>Política de Privacidade</h1>
+      <p>Atualizada em 14 de dezembro de 2026.</p>
+      <p>Esta política descreve o uso de dados pelo aplicativo de computador Lucas Shorts e por este site institucional. O responsável pela operação é o titular dos canais gerenciados pelo aplicativo. Para falar com o responsável, escreva para <a href="mailto:KingBad123321@gmail.com">KingBad123321@gmail.com</a>.</p>
+      <h2>Dados acessados e finalidades</h2>
+      <p>O aplicativo utiliza os serviços de API do YouTube. A autorização acontece no Google por OAuth. As operações são executadas nos canais próprios do titular, conforme as permissões concedidas.</p>
+      <ul>
+        <li><strong>YouTube Data API:</strong> identifica os canais autorizados e consulta nomes, identificadores, imagens, listas de uploads, dados de vídeos, títulos, descrições, tags, estatísticas disponíveis e informações de visibilidade, público infantil, processamento, agendamento e restrições regionais quando retornadas. Usa esses dados para vincular o canal correto, reconciliar a fila, evitar envios duplicados e acompanhar a publicação. Quando autorizado, envia os arquivos de vídeo e seus metadados ao YouTube e atualiza as configurações de publicação.</li>
+        <li><strong>YouTube Analytics API:</strong> consulta, quando disponíveis e autorizados, visualizações, visualizações engajadas, duração e percentual médios assistidos, curtidas, comentários, compartilhamentos e inscritos ganhos ou perdidos. A receita estimada só é consultada com permissão adicional para dados monetários.</li>
+      </ul>
+      <h2>Armazenamento e proteção</h2>
+      <p>No fluxo principal, os tokens OAuth são guardados no cofre de credenciais do sistema operacional por meio de <code>keyring</code>, separados por perfil de canal. O aplicativo mantém arquivos locais de configuração do cliente OAuth. Dados operacionais, como histórico, fila, agenda, autorizações locais, relatórios e diagnósticos, podem ficar no banco SQLite e em arquivos locais de cache, registro ou backup. O aplicativo não solicita a senha da conta Google.</p>
+      <h2>Retenção e exclusão</h2>
+      <p>Os registros locais podem permanecer para operação, auditoria, prevenção de duplicidade e recuperação. A apresentação de métricas no painel é limitada a coletas registradas nos últimos 30 dias. Esse limite de exibição não apaga os registros do banco. A revogação no Google e a desconexão local não executam uma limpeza automática de todo o banco, caches, logs e backups.</p>
+      <p>Para solicitar a exclusão dos dados locais de API, envie um e-mail ao responsável com a identificação do canal, sem compartilhar senha ou token. A exclusão é tratada manualmente pelo responsável, inclusive após a revogação, no prazo aplicável das políticas da API do YouTube. Apagar dados locais não apaga os vídeos ou outros registros no YouTube. Para removê-los do YouTube, use o YouTube Studio.</p>
+      <h2>Compartilhamento e hospedagem</h2>
+      <p>O aplicativo transmite dados ao Google e ao YouTube para autenticação e execução das operações autorizadas. As buscas e aquisições de mídia podem enviar termos de pesquisa e requisições aos provedores escolhidos. Os dados de canais e as credenciais OAuth não são enviados a esses provedores nesse fluxo. O Lucas Shorts não vende dados da conta nem os utiliza para publicidade direcionada.</p>
+      <p>Este site estático não inclui formulários, cookies próprios ou scripts de monitoramento. O provedor de hospedagem pode registrar informações técnicas de acesso para operar o serviço. Ao usar um link externo, aplicam-se os termos e a política do serviço de destino.</p>
+      <h2>Revogação do acesso</h2>
+      <p>Você pode remover o acesso do Lucas Shorts nas <a href="https://myaccount.google.com/connections">conexões de terceiros da Conta Google</a> ou nas <a href="https://security.google.com/settings/security/permissions">configurações de segurança do Google</a>. A opção de desconectar no aplicativo remove a credencial local. Para revogar a concessão no Google, use as configurações da sua conta.</p>
+      <p>Consulte também a <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.</p>
+    </article></main>
+  <footer><div class="wrap footer-inner"><span>Lucas Shorts · Aplicativo independente</span><a href="mailto:KingBad123321@gmail.com">Contato</a></div></footer>
+</body>
+</html>
